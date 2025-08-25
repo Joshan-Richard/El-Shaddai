@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "name": "Platinum Blue Dragon Ribbon Guppy",
+    "category": "Guppy",
+    "image": "platinum_blue_dragon_ribbon.png",
+    "bg_image": "bg1.png",
+    "description": "A stunning, high-grade Koi Guppy, selectively bred for its vibrant tri-color pattern resembling that of a Japanese Koi carp. A true centerpiece.",
+    "price": 24.99
+  },
+  {
+    "id": 2,
+    "name": "Halfmoon Yellow Mosaic Guppy",
+    "category": "Guppy",
+    "image": "halfmoon_yellow_mossaic.png",
+    "bg_image": "bg2.png",
+    "description": "Characterized by its large, wing-like pectoral fins and a stunningly intricate mosaic pattern on its tail. Graceful and full of personality.",
+    "price": 19.50
+  },
+  {
+    "id": 3,
+    "name": "Black Moscow",
+    "category": "Fighter",
+    "image": "black_moscow.png",
+    "bg_image": "bg3.png",
+    "description": "A Plakat-style Betta with iridescent, galaxy-like scales scattered across a marble, Koi-colored body. Each one is a unique work of art.",
+    "price": 35.00
+  },
+  {
+    "id": 4,
+    "name": "Full Black King Crown Betta",
+    "category": "Fighter",
+    "image": "https://coastgemusa.com/cdn/shop/files/1_7ba81e3c-829d-429f-a0cc-871d3c10ca24.jpg?v=1708844837",
+    "bg_image": "bg4.png",
+    "description": "A majestic Crowntail Betta with velvety black coloration and deeply serrated fins, resembling a king's crown. Incredibly dramatic and elegant.",
+    "price": 28.75
+  },
+  {
+    "id": 5,
+    "name": "German Blue Ram",
+    "category": "Cichlid",
+    "image": "https://www.liveaquaria.com/images/categories/large/lg80556-german-blue-ram.jpg",
+    "bg_image": "https://tropical-fish-keeping.com/wp-content/uploads/2023/12/German_Blue_Ram_Isolated.png",
+    "description": "A peaceful and stunningly colorful dwarf cichlid. Known for its electric blue sheen, yellow-orange head, and bright red eyes.",
+    "price": 18.00
+  },
+  {
+    "id": 6,
+    "name": "Cardinal Tetra",
+    "category": "Tetra",
+    "image": "https://tropical-fish-keeping.com/wp-content/uploads/2021/04/Cardinal-Tetra-scaled.jpg",
+    "bg_image": "https://pngimg.com/d/tetra_fish_PNG1.png",
+    "description": "An iconic shoaling fish with a brilliant neon blue stripe above a larger, vivid red stripe that runs the full length of its body.",
+    "price": 4.50
+  },
+  {
+    "id": 7,
+    "name": "Black Diamond Angelfish",
+    "category": "Angelfish",
+    "image": "https://aquaticarts.com/cdn/shop/files/Black-Diamond-Angelfish-2.jpg?v=1711666671",
+    "bg_image": "https://purepng.com/public/uploads/large/purepng.com-angelfishfishes-fresh-water-daimond-shape-laterally-compressed-body-9815246723377au4h.png",
+    "description": "A breathtaking variant of Angelfish featuring a deep, velvety black body with glittering diamond-like scales under the right light. Truly majestic.",
+    "price": 29.99
+  },
+  {
+    "id": 8,
+    "name": "High Grade S-Class Ranchu",
+    "category": "Goldfish",
+    "image": "https://kingkoigoldfish.com/cdn/shop/products/3.5_Inches_S-Class_Top_View_Ranchu_SYZ211210-M-32_-06_1200x.jpg?v=1639106096",
+    "bg_image": "bg2.png",
+    "description": "The 'King of Goldfish', this S-Class Ranchu has a perfectly arched back, no dorsal fin, and a prominent head growth or 'wen'. A prized specimen for connoisseurs.",
+    "price": 75.00
+  },
+  {
+    "id": 9,
+    "name": "Longfin Bristlenose Pleco",
+    "category": "Catfish",
+    "image": "https://imperialtropicals.com/cdn/shop/products/longfin-bristlenose-pleco-2_1024x.jpg?v=1629822607",
+    "bg_image": "bg3.png",
+    "description": "An excellent algae eater with a unique appearance due to its namesake bristles and beautiful, long-flowing fins. Both useful and ornamental.",
+    "price": 15.50
+  }
+]
